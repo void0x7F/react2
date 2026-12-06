@@ -19,6 +19,7 @@ class Form extends React.Component {
             value={this.state.lastName}
             onChange={this.update}
           />
+
           <input
             type="text"
             name="firstName"

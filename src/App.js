@@ -2,6 +2,7 @@ import "./App.css";
 import Header from "./components/Header";
 import Hello from "./components/Hello";
 import Form from "./components/Form";
+import Range from "./components/Range";
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <Header />
       <Hello />
       <Form />
+      <Range />
     </div>
   );
 }
