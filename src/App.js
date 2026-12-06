@@ -24,13 +24,23 @@ class App extends React.Component {
         name: "Linux via Rust",
         description: "Разработка консольных Linux-приложений на Rust",
       },
+      {
+        id: "3",
+        name: "67 колбаска бурмалда",
+        description: "Иди на запад",
+      },
     ],
+  };
+  removePost = (id) => {
+    this.setState({
+      programs: this.state.programs.filter((program) => program.id != id),
+    });
   };
   render() {
     return (
       <div className="App">
         <Header />
-        <PostList programs={this.state.programs} />
+        <PostList programs={this.state.programs} removePost={this.removePost} />
         <Hello />
         <Form />
         <Range />
